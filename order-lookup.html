@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>주문조회 | 미리메리크리스마스</title>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="notice">🎄 크리스마스 코스튬 구매 예약 접수 중 · 카카오톡·전화 상담 가능</div>
+<header class="site-header">
+  <div class="hrow">
+    <button class="icon-btn" id="menuBtn" aria-label="메뉴 열기">☰</button>
+    <a class="logo" href="index.html">🎄 미리메리크리스마스</a>
+    <div class="hicons">
+      <button class="icon-btn" id="searchBtn" aria-label="검색">🔍</button>
+      <button class="icon-btn" id="wishBtn" aria-label="위시리스트">♡<span class="badge" id="wishCount" hidden>0</span></button>
+    </div>
+  </div>
+  <nav id="nav" class="tabs">
+    <a href="index.html">홈</a><a href="index.html#costumes">NEW</a><a href="index.html#episode">EPISODE</a><a href="events.html">이벤트</a><a href="about.html">스토리</a><a class="btn small" href="contact.html">구매 예약</a>
+  </nav>
+</header>
+<main>
+  <section class="section story">
+    <h2>📦 주문 확인</h2>
+    <p class="sub">주문 후 확인 연락을 드려요. 주문 내용이 궁금하면 아래에 입력해 문의해 주세요.</p>
+    <div class="lookup">
+      <label>주문자 이름<input id="lkName" type="text" autocomplete="name"></label>
+      <label>연락처<input id="lkPhone" type="tel" autocomplete="tel" placeholder="010-0000-0000"></label>
+      <label>주문한 코스튬
+        <select id="lkItem"><option>산타 코스튬</option><option>루돌프 코스튬</option><option>엘프 코스튬</option><option>눈사람 코스튬</option><option>진저브레드 코스튬</option></select>
+      </label>
+      <button class="btn" id="lkBtn" type="button">문의 메시지 만들기</button>
+      <div class="tip" id="lkOut" hidden></div>
+      <p class="btns-c" id="lkLinks" hidden><a class="btn ghost" href="https://open.kakao.com/o/g7EviOXi" target="_blank" rel="noopener">카카오톡 채널 열기</a><a class="btn ghost" href="tel:01026148095">전화 문의</a></p>
+    </div>
+    <p class="note">입력한 내용은 저장되지 않아요. 만들어진 메시지를 카카오톡에 붙여 넣어 보내 주세요.</p>
+  </section>
+</main>
+<footer class="site-footer">
+  <b>🎄 미리메리크리스마스</b>
+  <p class="cs">고객센터 <a href="tel:01026148095">010-2614-8095</a></p>
+  <p class="flinks"><a href="order-lookup.html">주문 / 배송 조회</a> · <a href="https://open.kakao.com/o/g7EviOXi" target="_blank" rel="noopener">카카오톡 상담</a> · <a href="contact.html">구매 예약</a></p>
+  <div class="biz-block">
+    <p><b>미리메리크리스마스 사업자 정보</b></p>
+    <p>상호 미리메리크리스마스 · 대표자 000</p>
+    <p>사업자등록번호 000-00-00000 · 통신판매업 신고번호 제0000-00-0000호</p>
+    <p>주소 (입력 필요) · 이메일 kkang8095@gmail.com</p>
+    <p>개인정보보호책임자 000</p>
+  </div>
+  <p class="flinks2"><a href="about.html">회사소개</a><a href="guide.html">이용안내</a><a href="privacy.html">개인정보처리방침</a></p>
+  <p class="copy">COPYRIGHT © 미리메리크리스마스. All rights reserved.</p>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
